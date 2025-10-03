@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hola, soy Jedova
 
-<!--
-**Jedova/Jedova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy **Ingeniero Civil Químico** con más de 11 años de experiencia en sustentabilidad y cambio climático.  
+Actualmente me enfoco en aplicar mis conocimientos en **carbono neutralidad** y **eficiencia energética** al desarrollo de **soluciones digitales**.
 
-Here are some ideas to get you started:
+## 🚀 Intereses
+- Cambio climático y sostenibilidad 🌱
+- Eficiencia energética ⚡
+- Desarrollo de proyectos digitales 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Proyectos destacados
+- [Dj_H2_M7_P4](https://github.com/Jedova/Dj_H2_M7_P4) – Plataforma de gestión de inmuebles con Django.
+
+## 📫 Conéctate conmigo
+- 📧 nemergy.consulting@gmail.com
+- 🌐 [www.nemergy.cl](http://www.nemergy.cl)
+
